@@ -1,7 +1,8 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-  /* config options here */
-};
+  serverExternalPackages: ['web-push', '@prisma/client'],
+  experimental: {},
+}
 
-export default nextConfig;
+export default nextConfig

@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Vercel
+.vercel
+
+# SQLite dev database
+prisma/dev.db
+prisma/*.db
+
+# Dev/test scripts
+check_push.js
+list_events.js
+test_db.js
+cron-runner.mjs
